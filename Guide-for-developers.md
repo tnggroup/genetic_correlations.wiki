@@ -61,6 +61,16 @@ Add dependencies to this file following the required format. Note: this file use
 
 This file is version controlled by the repository and it may be an idea to put online only documentation parts that change more frequently in the Wiki-section of the GitHub repository, which is not covered by the repository versioning.
 
+## Developing your package - documenting your functions
+
+<img width="471" alt="image" src="https://user-images.githubusercontent.com/16742853/235715171-ac827c01-e42a-4e27-98a3-5700e95def57.png">
+
+Use the template for the ``hello()`` function in 'R/hello.R' and 'man/hello.Rd' to document your function. You will need to have one documentation file per R file. While it is technically possible to have multiple functions and objects defined in each R file, I don't know ho w documentation will be linked to these from the corresponding documentation file in that case.
+
+## Other code and files
+
+If you have other folders that are not part of the R package standard folders, these will not impact your R package nature of the project. For example, you can have other scripts in other folders than R, such as our 'scripts' folder, that will not be built into the package, but are still version controlled as part of the repository.
+
 
 ## Building the R package
 
@@ -103,3 +113,11 @@ You can then access all content defined in the R folder of your built package th
 # Working with Google Sheets in R
 
 We're using the dependencies 'googledrive' and 'googlesheets4' to communicate with Google Sheets.
+
+On computers with graphical user interfaces, such as your laptop, these packages handle logins to a protected Google Sheet using your credentials entered through your web-browser and then cached in a default place. On CREATE we can't use this method, but need to send the credentials using a service account token (SAT). I have created a SAT for the new copy of the GWAS repository metadata spreadsheet using my account which we can use as service account. In the code, the file containing the SAT must be specified as part of the authentication.
+```
+serviceAccountTokenPath=normalizePath("/scratch/prj/gwas_sumstats/tngpipeline/tngpipeline-8130dbd7d58a.json",mustWork = T)
+drive_auth(email = "johan.kallberg_zvrskovec@kcl.ac.uk", path = serviceAccountTokenPath)
+gs4_auth(token = drive_token())
+
+```
