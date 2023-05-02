@@ -1,6 +1,5 @@
 # Developing R packages
 
-
 ## Rationale
 
 1. R packages is a convenient way of encapsulating your programs and transfer them across platforms, such as between a computational cluster (ex. our CREATE) and your own personal computer.
@@ -80,7 +79,8 @@ To build the R package in R studio you select 'Build/Clean and rebuild' which wi
 
 Make sure you add, commit, and push all the project files to GitHub.
 ```
-#in the project folder
+#Example
+#Run in the project folder
 git pull #may not be needed, but just to be sure you have the latest repository version
 git status #see which files are added, updated, need to be added etc
 git add project_name.Rproj
