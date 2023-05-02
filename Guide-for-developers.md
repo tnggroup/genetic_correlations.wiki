@@ -36,7 +36,7 @@ Root folder [Project folder in the name of the package (project_name) and reposi
 .&emsp;&emsp;&emsp;.  
 .&emsp;&emsp;&emsp;. . . function2.R  
 .  
-. . . man  [R package specific folder containing manual entries; files with documentation corresponding to files in the R folder]
+. . . man  [R package specific folder containing manual entries; files with documentation corresponding to files in the R folder]  
 .&emsp;&emsp;&emsp;.  
 .&emsp;&emsp;&emsp;. . . function1.Rd  
 .&emsp;&emsp;&emsp;.  
