@@ -16,6 +16,8 @@ In R studio, navigate to File/New project... and choose 'R Package', and create 
 
 ## R package and GitHub project structure
 
+The folder structure of your project should now look something like this:
+
 Root folder [Project folder in the name of the package (project_name) and repository (but not always)]  
 .  
 . . . project_name.Rproj [The project file - contains metadata about this project being an R package project]  
@@ -29,7 +31,14 @@ Root folder [Project folder in the name of the package (project_name) and reposi
 . . . README.md [GitHub specific readme file which will be rendered on the repository front page]  
 .  
 . . . R [R package specific folder which should contain the R code you want to include in the built package (functions and objects)]  
+.&emsp;&emsp;&emsp;.  
+.&emsp;&emsp;&emsp;. . . function1.R  
+.&emsp;&emsp;&emsp;.  
+.&emsp;&emsp;&emsp;. . . function2.R  
 .  
 . . . man  [R package specific folder containing manual entries; files with documentation corresponding to files in the R folder]
-
+.&emsp;&emsp;&emsp;.  
+.&emsp;&emsp;&emsp;. . . function1.Rd  
+.&emsp;&emsp;&emsp;.  
+.&emsp;&emsp;&emsp;. . . function2.Rd 
 
