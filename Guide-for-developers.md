@@ -43,7 +43,7 @@ Root folder [Project folder in the name of the package (project_name) and reposi
 
 ## Developing your package, general
 
-R studio will have filled in all pre-made files with template data. In addition, there is an example R-file called 'hello.R' with a corresponding documentation file 'hello.Rd' which are used to demonstrate the documentation feature.
+R studio will have filled in all pre-made files with template data. In addition, there is an example R code file 'R/hello.R' with a corresponding documentation file 'man/hello.Rd' which are used to demonstrate the documentation feature.
 
 ## Developing your package - DESCRIPTION
 <img width="611" alt="image" src="https://user-images.githubusercontent.com/16742853/235706760-ce2d0568-1ea1-4b38-a289-f743df33766f.png">
