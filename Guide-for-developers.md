@@ -62,7 +62,7 @@ git commit -a -m "Added R package structure"
 git push
 ```
 
-The package can then be installed anywhere with access to GitHub.
+The package can then be installed anywhere with access to GitHub. You will need to install the 'devtools' package for this (available on CRAN, i.e. you can install with 'install.packages('devtools')')
 ```
 devtools::install_github("johanzvrskovec/shru") #will install the remote main branch from an unprotected public repository
 ```
@@ -76,5 +76,7 @@ You can install the package using a specific branch or tag, which could be set t
 ```
 devtools::install_github("tnggroup/genetic_correlations",ref = 'edits_after_test_jz', auth_token = "YOUR_PAT")
 ```
+
+You can then access all content defined in the R folder of your built package though ``mypackage::myfunction()`` or ``mypackage::myobject`` or  without the mypackage:: notation by using ``library(mypackage)`` or ``require(mypackage)``.
 
 
