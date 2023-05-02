@@ -54,7 +54,7 @@ The version will control under which version the package will be installed and t
 ## Developing your package - NAMESPACE
 <img width="471" alt="image" src="https://user-images.githubusercontent.com/16742853/235709633-10c8e35c-2b18-4b47-a021-188b86b52fdd.png">
 
-Add dependencies to this file following the required format. Note: this file use the syntax ``import(mypackage)`` rather than ``library(mypackage)`` or ``require(mypackage)``.
+Add dependencies to this file following the required format. Note: this file uses the syntax ``import(mypackage)`` rather than ``library(mypackage)`` or ``require(mypackage)``.
 
 ## Developing your package - README.md
 
