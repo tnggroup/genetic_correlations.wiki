@@ -40,7 +40,23 @@ Root folder [Project folder in the name of the package (project_name) and reposi
 .&emsp;&emsp;&emsp;.  
 .&emsp;&emsp;&emsp;. . . function1.Rd  
 .&emsp;&emsp;&emsp;.  
-.&emsp;&emsp;&emsp;. . . function2.Rd 
+.&emsp;&emsp;&emsp;. . . function2.Rd
+
+## Developing your package, general
+
+R studio will have filled in all pre-made files with template data. In addition, there is an example R-file called 'hello.R' with a corresponding documentation file 'hello.Rd' which are used to demonstrate the documentation feature.
+
+## Developing your package - DESCRIPTION
+<img width="611" alt="image" src="https://user-images.githubusercontent.com/16742853/235706760-ce2d0568-1ea1-4b38-a289-f743df33766f.png">
+
+This is the template DESCRIPTION file with the package name filled i; 'tngpipeline'. The package name in this file defines the name of the package irrespective of the project folder name or the repository name. We should try to harmonise these though.
+The version will control under which version the package will be installed and treated by R.
+
+## Developing your package - DESCRIPTION
+<img width="471" alt="image" src="https://user-images.githubusercontent.com/16742853/235709633-10c8e35c-2b18-4b47-a021-188b86b52fdd.png">
+
+Add dependencies to this file following the required format. Note: this file use the syntax ``import(mypackage)`` rather than ``library(mypackage)`` or ``require(mypackage)``.
+
 
 ## Building the R package
 
@@ -80,3 +96,6 @@ devtools::install_github("tnggroup/genetic_correlations",ref = 'edits_after_test
 You can then access all content defined in the R folder of your built package though ``mypackage::myfunction()`` or ``mypackage::myobject`` or  without the mypackage:: notation by using ``library(mypackage)`` or ``require(mypackage)``.
 
 
+# Working with Google Sheets in R
+
+We're using the dependencies 'googledrive' and 'googlesheets4' to communicate with Google Sheets.
