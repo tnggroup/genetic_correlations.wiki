@@ -52,10 +52,14 @@ R studio will have filled in all pre-made files with template data. In addition,
 This is the template DESCRIPTION file with the package name filled i; 'tngpipeline'. The package name in this file defines the name of the package irrespective of the project folder name or the repository name. We should try to harmonise these though.
 The version will control under which version the package will be installed and treated by R.
 
-## Developing your package - DESCRIPTION
+## Developing your package - NAMESPACE
 <img width="471" alt="image" src="https://user-images.githubusercontent.com/16742853/235709633-10c8e35c-2b18-4b47-a021-188b86b52fdd.png">
 
 Add dependencies to this file following the required format. Note: this file use the syntax ``import(mypackage)`` rather than ``library(mypackage)`` or ``require(mypackage)``.
+
+## Developing your package - README.md
+
+This file is version controlled by the repository and it may be an idea to put online only documentation parts that change more frequently in the Wiki-section of the GitHub repository, which is not covered by the repository versioning.
 
 
 ## Building the R package
