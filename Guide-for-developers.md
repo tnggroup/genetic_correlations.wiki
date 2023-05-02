@@ -114,8 +114,9 @@ You can then access all content defined in the R folder of your built package th
 
 We're using the dependencies 'googledrive' and 'googlesheets4' to communicate with Google Sheets.
 
-On computers with graphical user interfaces, such as your laptop, these packages handle logins to a protected Google Sheet using your credentials entered through your web-browser and then cached in a default place. On CREATE we can't use this method, but need to send the credentials using a service account token (SAT). I have created a SAT for the new copy of the GWAS repository metadata spreadsheet using my account which we can use as service account. In the code, the file containing the SAT must be specified as part of the authentication.
+On computers with graphical user interfaces, such as your laptop, these packages handle logins to a protected Google Sheet using your credentials entered through your web-browser and then cached in a default place. On CREATE we can't use this method, but need to send the credentials using a service account token (SAT). I have created a SAT for the new copy of the GWAS repository metadata spreadsheet using my account which we can use as service account. In the code, the file containing the SAT must be specified as part of the authentication. The code here is based on [this guide](https://gargle.r-lib.org/articles/non-interactive-auth.html).
 ```
+#example
 serviceAccountTokenPath=normalizePath("/scratch/prj/gwas_sumstats/tngpipeline/tngpipeline-8130dbd7d58a.json",mustWork = T)
 drive_auth(email = "johan.kallberg_zvrskovec@kcl.ac.uk", path = serviceAccountTokenPath)
 gs4_auth(token = drive_token())
