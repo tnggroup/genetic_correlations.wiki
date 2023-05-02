@@ -12,7 +12,7 @@
 
 Create your repository on GitHub with pre-generated files corresponding to the license etc that you want to use. Clone and check out this repository folder to your hard drive.
 
-In R studio, navigate to File/New project... and choose 'R Package', and create the project in the checked out repository folder to merge the R project files with the GitHub specific files. This will set up the project with the right settings to build an R package from your project structure. Do not forget to add all new files from the R project structure to the Git repository.
+In R studio, navigate to 'File/New project...' and choose 'R Package', and create the project in the checked out repository folder to merge the R project files with the GitHub specific files. This will set up the project with the right settings to build an R package from your project structure. Do not forget to add all new files from the R project structure to the Git repository.
 
 ## R package and GitHub project structure
 
@@ -41,4 +41,40 @@ Root folder [Project folder in the name of the package (project_name) and reposi
 .&emsp;&emsp;&emsp;. . . function1.Rd  
 .&emsp;&emsp;&emsp;.  
 .&emsp;&emsp;&emsp;. . . function2.Rd 
+
+## Building the R package
+
+To build the R package in R studio you select 'Build/Clean and rebuild' which will check the validity of the code and install the package locally in your default location for packages. The package will also be loaded in the current project. If there are any code or configuration errors, these may cause the package to not build.
+
+## Distributing the R package through GitHub
+
+Make sure you add, commit, and push all the project files to GitHub.
+```
+#in the project folder
+git pull #may not be needed, but just to be sure you have the latest repository version
+git status #see which files are added, updated, need to be added etc
+git add project_name.Rproj
+git add DESCRIPTION
+git add NAMESPACE
+git add R
+git add man
+git commit -a -m "Added R package structure"
+git push
+```
+
+The package can then be installed anywhere with access to GitHub.
+```
+devtools::install_github("johanzvrskovec/shru") #will install the remote main branch from an unprotected public repository
+```
+
+Our repository is private however, so you need to verify yourself - YOUR_PAT is where you need to add your personal access token (PAT). See [these instructions](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token) on how to create a GitHub PAT. You do not need to authenticate for public repositories.
+```
+devtools::install_github("tnggroup/genetic_correlations", auth_token = "YOUR_PAT")
+```
+
+You can install the package using a specific branch or tag, which could be set to correspond to a fixed version freeze or different package flavours.
+```
+devtools::install_github("tnggroup/genetic_correlations",ref = 'edits_after_test_jz', auth_token = "YOUR_PAT")
+```
+
 
