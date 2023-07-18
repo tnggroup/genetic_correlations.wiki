@@ -13,7 +13,7 @@ File data is located on the CREATE HPC under the folder
 (previously on Rosalind under /scratch/groups/gwas_sumstats, or even older /mnt/lustre/groups/ukbiobank/sumstats)
  
 # How to contribute to the repository
-See the 
+See the [How-to-contribute-to-the-repository](https://github.com/tnggroup/genetic_correlations/wiki/How-to-contribute-to-the-repository) section about how to submit data. Please do not add 
  
 We are rebuilding the way we process the summary statistics collection and the web-app should not be used for uploading new sumstats. (deprecated) This [guide](https://docs.google.com/document/d/1X68rwW3WPeuMr555iQMNc68LYlbTk5AT30KmJpi1U_A/edit?usp=sharing) explained the old procedure.
 # Resources
