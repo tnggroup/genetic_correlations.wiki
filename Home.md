@@ -13,9 +13,7 @@ File data is located on the CREATE HPC under the folder
 (previously on Rosalind under /scratch/groups/gwas_sumstats, or even older /mnt/lustre/groups/ukbiobank/sumstats)
  
 # How to contribute to the repository
-You may put new original sumstat files under /scratch/groups/gwas_sumstats/new for future standard processing and database entry. You may use the provided documentation standard in ANNOTATE_YOUR_NEW_GWAS_SUMSTAT_TEMPLATE.txt (located in the folder) to make it possible to import the data later in an automated fashion.
- 
-If you have edit permission in the metadata spreadsheet, you may also manually edit the metadata there.
+See the 
  
 We are rebuilding the way we process the summary statistics collection and the web-app should not be used for uploading new sumstats. (deprecated) This [guide](https://docs.google.com/document/d/1X68rwW3WPeuMr555iQMNc68LYlbTk5AT30KmJpi1U_A/edit?usp=sharing) explained the old procedure.
 # Resources
