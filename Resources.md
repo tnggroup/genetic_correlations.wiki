@@ -1,9 +1,10 @@
-#CREATE
+# CREATE
+
 The GWAS repository resides on the CREATE computational cluster under `/scratch/prj/gwas_sumstats`, using the [group](https://portal.er.kcl.ac.uk/groups) _gwas_sumstats_.
 
-#Metadata
+# Metadata
 
-#Other GWAS summary statistics sources
+# Other GWAS summary statistics sources
 [Psychiatric Genomics Consortium (PGC)](https://www.med.unc.edu/pgc/) (has original PGC datasets)
  
 [GWAS Catalog](https://www.ebi.ac.uk/gwas/) (an online database of published GWAS studies)
