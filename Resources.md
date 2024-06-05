@@ -4,6 +4,8 @@ The GWAS repository resides on the CREATE computational cluster under `/scratch/
 
 # Metadata
 
+The metadata describing the content on CREATE is stored in a Google spreadsheet. The current link is [this](https://docs.google.com/spreadsheets/d/1gjKI0OmYUxK66-HoXY9gG4d_OjiPJ58t7cl-OsLK8vU/edit#gid=0). Please use the announced link here and update any old references you may have in case we decide to move the official metadata location.
+
 # Other GWAS summary statistics sources
 [Psychiatric Genomics Consortium (PGC)](https://www.med.unc.edu/pgc/) (has original PGC datasets)
  
