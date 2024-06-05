@@ -16,14 +16,7 @@ File data is located on the CREATE HPC under the folder
 See the [How-to-contribute-to-the-repository](https://github.com/tnggroup/genetic_correlations/wiki/How-to-contribute-to-the-repository) section about how to submit data. Please do not add metadata to the spreadsheet unless the files are also immediately processed and moved to the repository storage folders (original, cleaned, munged etc), as other users may rely on the spreadsheet to describe what files are available.
  
 We are rebuilding the way we process the summary statistics collection and the web-app should not be used for uploading new sumstats. (deprecated) This [guide](https://docs.google.com/document/d/1X68rwW3WPeuMr555iQMNc68LYlbTk5AT30KmJpi1U_A/edit?usp=sharing) explained the old procedure.
-# Resources
-The previous web-tool database, containing documentation of all datasets in the repository, has been saved under the [Genetic Correlations pipeline collaborative project](https://github.com/tnggroup/genetic_correlations). You can read the database content by accessing the [tsv-export](https://raw.githubusercontent.com/tnggroup/genetic_correlations/main/data_gwas_sumstats_repository_2021/database_export_gwas_reference_category_phenotype.tsv?token=GHSAT0AAAAAABT5JLLVT3LSEFRFK2UCHQQUYXQ2OVA) or the [R-dataset export](https://github.com/tnggroup/genetic_correlations/blob/main/data_gwas_sumstats_repository_2021/database_export_gwas_reference_category_phenotype.Rds?raw=true).
-[Psychiatric Genomics Consortium (PGC)](https://www.med.unc.edu/pgc/) (has original PGC datasets)
- 
-[GWAS Catalog](https://www.ebi.ac.uk/gwas/) (an online database of published GWAS studies)
- 
-(inactivated) The Cool Web-tool to upload GWAS summary statistics to our GWAS database: http://10.200.105.5/ (you need to have a VPN connection towards Rosalind activated, with Tunnelblick for example)
+
 # Contact
 
- 
 If you experience any problems with any of the repository resources, or have other queries, please contact Johan Källberg Zvrskovec.
